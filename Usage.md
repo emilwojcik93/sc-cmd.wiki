@@ -1,4 +1,4 @@
-%CONSOLE% support Copy [CTRL+C] and Paste [CRTL+V] keyboard shortcut also like it's mention in Introduction all logs are stored in %LOG% file. Parameters can be modified through USER.cfg file that's have to be created in %USER% dir.
+%CONSOLE% support Copy [CTRL+C] and Paste [CRTL+V] keyboard shortcut also like it's mention in Introduction all logs are stored in %LOG% file. Parameters can be modified through %USER% file.
 
    - `TAB` is autocomplete button which mean that you can automatically fills in partially typed commands
 
