@@ -1,4 +1,6 @@
-Parameter `Con_Restricted = 0` is require to unlock the console to accept in game USER.cfg file.
+Parameter `Con_Restricted = 0` is require to unlock USER.cfg file in game.
+
+Semicolon `;` is used to comment out something from USER.cfg eg. description of parameter or unwanted parameter.
 
 %CONSOLE% support Copy [CTRL+C] and Paste [CRTL+V] keyboard shortcut also like it's mention in Introduction all logs are stored in %LOG% file. Parameters can be modified through %USER% file.
 
