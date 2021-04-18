@@ -1,1 +1,1 @@
-No wiki, only README.md
+No wiki, only [README.md](https://github.com/emilwojcik93/sc-cmd)
